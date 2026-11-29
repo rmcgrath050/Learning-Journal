@@ -115,3 +115,51 @@ Have I participated in a data community (online or in person) in the last 6 mont
 
 <b>Good website for Project Data checks: </b> 
 https://www.startdataengineering.com/post/types-of-dq-checks/ 
+
+
+## L5: Engaging with appropriate professional development activities
+
+In a fast-evolving field like data engineering, relying solely on day-to-day work for growth isn’t enough. Structured development activities - like courses, certifications, and conferences - give you the chance to learn new tools, gain recognised credentials, and connect with the wider data community. 
+
+
+<b>Links to help my development of growth in Data!!!!</b>
+
+<img width="1092" height="820" alt="image" src="https://github.com/user-attachments/assets/45226073-e8e1-479a-aa17-0a1598837219" />
+
+<br>
+
+####Example of a development plan
+
+Plan is to:
+- Improve confidence with real-time data processing
+- Learn about data governance
+- Become more confident leading technical conversations
+
+He selects a mix of activities:
+- Attends a 2-day Kafka workshop in April
+- Registers for a free Snowflake webinar in June
+- Joins an internal project on data quality automation
+- Enrols in a self-paced course on data stewardship and policy
+- Schedules time monthly to reflect on learning and plan next steps
+<br>
+
+
+My personal development plan think about:
+- One online course you could complete in the next 3 months
+- One event or community you could engage with (online or in person)
+- One internal opportunity where you could apply or extend this skill
+
+
+## L6: Assessing the value of certifications and further education
+
+Further education can include:
+1. Technical certifications: AWS Certified Data Engineer, Google Cloud Data Engineer, dbt Certified Developer
+2. Professional Diplomas: Level 6+ qualifications in data science, AI, data management
+3. Postgraduate Study: MSc in Data Engineering, Applied AI, or Data Science
+4. Specialist Microcredentials
+5. Microsoft Nanodegrees, Coursera Specialisations, LinkedIn Learning Paths
+
+##L7: Summary
+
+
+
