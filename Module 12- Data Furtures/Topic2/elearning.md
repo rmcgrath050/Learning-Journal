@@ -109,9 +109,9 @@ Have I participated in a data community (online or in person) in the last 6 mont
 <br>
 ** Tip: don’t just skim headlines - read case studies, post-implementation writeups, and user feedback!
 
-
-
-
-
 <img width="859" height="762" alt="image" src="https://github.com/user-attachments/assets/25a78f4d-b594-4a2e-b4bb-17c6cfdb713c" />
 
+<br>
+
+<b>Good website for Project Data checks: </b> 
+https://www.startdataengineering.com/post/types-of-dq-checks/ 
