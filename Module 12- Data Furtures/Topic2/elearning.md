@@ -40,8 +40,78 @@ Action Steps:
 ## L3: Connected for success: Networking strategies in data careers
 
 <br>
-
 <img width="961" height="761" alt="image" src="https://github.com/user-attachments/assets/8d2e0b39-64a2-45a7-b077-489e263f40f8" />
 
 
-Attend a DataOps conference (Q4)
+
+#### Relationships
+
+<b>Data scientists and analysts</b>
+They often rely on you for clean, well-structured, and timely data. Strong relationships here mean:
+- You get early input into modelling needs or feature design
+- They understand your pipeline constraints and can adjust accordingly.
+- Feedback loops shorten — problems get solved faster.
+
+How to build trust:
+- Offer regular updates when pipeline changes are made.
+- Be proactive in suggesting data transformations or optimisations.
+- Invite them to contribute test cases or validation criteria for new data sources.
+
+<br>
+
+<b>Software Engineers</b>
+These teams help shape the infrastructure and systems your pipelines rely on.
+- Good collaboration here ensures better platform performance, observability, and resilience.
+- You may need to negotiate access, dependencies, or architectural trade-offs
+
+How to build trust:
+- Attend sprint planning or architecture meetings when invited.
+- Share infrastructure or scaling concerns clearly and early.
+- Respect and align with their versioning, testing, and deployment standards.
+
+<br>
+
+<b>Product Owners / Business Stakeholders</b>
+- These are the people who define what problems you're solving and why the data matters.
+- The stronger your relationship, the more likely you are to build data solutions that actually get used.
+- You gain context, which helps you design better schemas, tests, and success metrics.
+
+How to build trust:
+- Ask clarifying questions about business value and expected outcomes.
+- Offer visual demos or simple dashboards to show progress, not just code.
+- Translate technical blockers into business risks or trade-offs they can understand.
+
+<br>
+
+<b>Goverenance , Risk and complance team </b>
+- This group ensures your work aligns with privacy laws, security standards, and organisational policies.
+- Involving them early can prevent costly rework or reputation damage.
+- A good relationship here gives you support in designing responsible, secure data systems
+
+<br>
+
+How to build trust:
+- Be proactive: ask about rules before launching new pipelines or accessing sensitive data.
+- Document your data handling clearly and share when requested.
+- Help find practical solutions that balance risk and agility.
+
+Have I participated in a data community (online or in person) in the last 6 months?
+
+## L4: Emerging technologies and industry trends
+
+** Maybe research some of these terms more! 
+
+
+<img width="1014" height="624" alt="image" src="https://github.com/user-attachments/assets/b703f697-54a5-4f33-b204-7882041fe79d" />
+
+
+<br>
+<br>
+** Tip: don’t just skim headlines - read case studies, post-implementation writeups, and user feedback!
+
+
+
+
+
+<img width="859" height="762" alt="image" src="https://github.com/user-attachments/assets/25a78f4d-b594-4a2e-b4bb-17c6cfdb713c" />
+
