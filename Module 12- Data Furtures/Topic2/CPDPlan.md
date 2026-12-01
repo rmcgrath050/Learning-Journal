@@ -41,12 +41,16 @@ As part of the GCP migration, I want to get a deeper understanding of cloud engi
 Review the KSBS for my apprenticehship , go over theory or practise with any that im not familiar with 
 
 3. Are these goals SMART (Specific, Measurable, Achievable, Relevant, Timebound)?
+ 
+- Specific: Review KSBs of the L5 Data eng apparencticship regarding AM1 and ensuring i have these covered also for AM2. Identify any gaps in my knowledge or evidence and work towards addressing them.
+  
+- Measurable: Track my progress through weekly reviews of the KSBs, discussions with peers, and recording any gaps or areas requiring further development. Complete mock interviews and use the feedback received to identify areas for improvement and build confidence in discussing my knowledge and evidence.
+  
+- Achievable: This is achievable by dedicating time each week to reviewing the KSBs, reflecting on my apprenticeship work and seeking support from peers where needed.
 
-  Specific - Review KSBs of the L5 Data eng apparencticship regarding AM1 and ensuring i have these covered also for AM2.
-  Measurable - Measurable by gaining confidence weekly discussing these with peers, will also receive good feedback from               mock interview
-  Achievable - yes 
-  Relvant - relevant to my ongoing apprenticehsip and to the upcoming gateway call 
-  Timebound - aim to review any outstanding KSBS i dont understand over the next 2 months 
+- Relvant: This goal is relevant to my ongoing Level 5 Data Engineering apprenticeship, helping me prepare for my upcoming gateway call and ensuring I am confident in demonstrating my knowledge, skills and behaviours.
+
+- Timebound: Over the next two months, I will review all relevant KSBs, focus on any outstanding areas I do not fully understand, and work towards improving my confidence and readiness for gateway through weekly reviews and mock interview practice.
 
   
 
