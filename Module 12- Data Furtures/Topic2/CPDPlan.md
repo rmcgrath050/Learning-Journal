@@ -38,8 +38,18 @@ As part of the GCP migration, I want to get a deeper understanding of cloud engi
 
 1. What short-term learning goals can I set that align with my development needs?
 
-2. Are these goals SMART (Specific, Measurable, Achievable, Relevant, Timebound)?
+Review the KSBS for my apprenticehship , go over theory or practise with any that im not familiar with 
 
-3. What will you do to achieve these goals?
+3. Are these goals SMART (Specific, Measurable, Achievable, Relevant, Timebound)?
 
-4. Do my goals align with organisational priorities or EPA readiness?
+  Specific - Review KSBs of the L5 Data eng apparencticship regarding AM1 and ensuring i have these covered also for AM2.
+  Measurable - Measurable by gaining confidence weekly discussing these with peers, will also receive good feedback from               mock interview
+  Achievable - yes 
+  Relvant - relevant to my ongoing apprenticehsip and to the upcoming gateway call 
+  Timebound - aim to review any outstanding KSBS i dont understand over the next 2 months 
+
+  
+
+5. What will you do to achieve these goals?
+
+6. Do my goals align with organisational priorities or EPA readiness?
