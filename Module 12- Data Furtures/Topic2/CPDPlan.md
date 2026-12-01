@@ -71,3 +71,6 @@ Measurable – Believe I could go for certification in GCP.
 Achievable – Bit of a question on this, I need to research whether future cohorts are still planned to be offred.
 Relevant – Absolutely, GCP is where our work is moving to.
 Time Bound – it is a course over multiple weeks, so yes time bound
+
+
+- look at snowflake breaches 
