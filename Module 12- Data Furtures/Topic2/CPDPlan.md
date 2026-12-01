@@ -13,13 +13,26 @@ As part of the GCP migration, I want to get a deeper understanding of cloud engi
 - Python 
 
 4. Which knowledge, skills or behaviours (KSBs) do I use regularly?
-- 
+
+#### Data Quality performance 
+
+- Explains how they monitor different types of data store to optimise system management, performance and availability. (K1, S7)
+- Defines data normalisation principles and the advantages that they achieve for data protection, redundancy and inconsistent dependency. (K3)
+- Explains the inherent risks of data and how to ensure data quality (K5)
+- Describes how they use data ingestion frameworks such as streaming, batching and on demand services to move data from one location to another in order to optimise data ingestion processes. (K18, S15)
+
+#### Data product deployment and evaluation
+
+
 
 6. Where are the gaps in my knowledge, skills, or behaviours?
+- Explains the principles of descriptive, predictive and prescriptive analytics. (K27) - Unfamiliar with predictive / prescriptive
+- Describes how they use data ingestion frameworks such as streaming, batching and on demand services to move data from one location to another in order to optimise data ingestion processes. (K18, S15) - need to get familiar with streaming and on demand services 
 
-7. What feedback (formal or informal) have I received recently? 
+8. What feedback (formal or informal) have I received recently? 
 
-
+- Not having enough confidence in my abilities and myself.
+- 
 
 ## Part B – Setting SMART Goals (LO2)
 
