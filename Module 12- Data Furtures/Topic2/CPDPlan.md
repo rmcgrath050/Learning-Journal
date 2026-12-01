@@ -52,8 +52,22 @@ Review the KSBS for my apprenticehship , go over theory or practise with any tha
 
 - Timebound: Over the next two months, I will review all relevant KSBs, focus on any outstanding areas I do not fully understand, and work towards improving my confidence and readiness for gateway through weekly reviews and mock interview practice.
 
-  
+
 
 5. What will you do to achieve these goals?
+- Review what I have confidence in so far and then document what needs to be looked at further
+- google co lab notebooks for upskilling on python, 
 
-6. Do my goals align with organisational priorities or EPA readiness?
+7. Do my goals align with organisational priorities or EPA readiness?
+
+
+### Other ideas: 
+- By end of Q1, complete an agreed introductory GCP learning pathway, document how the learning relates to our planned migration and investigate Google Cloud Engineer certification options
+- 1st Databricks certification complete within 3 months after apprenticeship.  Meets all the SMART criteria.
+
+- So I've seen before my work offering a skills boost cohort in GCP, several weeks for learning. Due to apprenticeship I didn't sign up but I'm interested in the future, so my SMART:
+Specific – GCP Skills Boost 
+Measurable – Believe I could go for certification in GCP.
+Achievable – Bit of a question on this, I need to research whether future cohorts are still planned to be offred.
+Relevant – Absolutely, GCP is where our work is moving to.
+Time Bound – it is a course over multiple weeks, so yes time bound
