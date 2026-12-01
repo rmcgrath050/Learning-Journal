@@ -52,6 +52,13 @@ Review the KSBS for my apprenticehship , go over theory or practise with any tha
 
 - Timebound: Over the next two months, I will review all relevant KSBs, focus on any outstanding areas I do not fully understand, and work towards improving my confidence and readiness for gateway through weekly reviews and mock interview practice.
 
+other actions:
+- Review a set number of KSBs each week.
+- Maintain a tracker showing which KSBs I understand and which need further work.
+- Identify examples from my workplace projects to demonstrate each KSB.
+- Complete at least 1–2 mock interviews before the end of the two months.
+- Review feedback from mock interviews and address any identified gaps.
+- Complete a final KSB review before my gateway call.
 
 
 5. What will you do to achieve these goals?
@@ -73,4 +80,22 @@ Relevant – Absolutely, GCP is where our work is moving to.
 Time Bound – it is a course over multiple weeks, so yes time bound
 
 
-- look at snowflake breaches 
+- look at snowflake breaches !!
+
+
+### Activity 3: 
+
+
+1. Who are my current internal and external professional contacts?
+- my engineering team, wider engineer team and SLA/ data product owners
+
+2. Who could support or guide my career development?
+- my manager, BPP coach , another engineer from a different team to view their pattern of working? 
+
+Which communities or professional platforms should I join or engage with?
+- DataTalks.Club , r/dataengineering, Data Community, LinkedIn, GitHubGitHub, GitHub , stack overflow communities , meetup 
+
+What steps will I take to build or strengthen relationships in my network?
+- network more in team, hackathons, team building days etc
+
+- 
