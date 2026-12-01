@@ -83,7 +83,7 @@ Time Bound – it is a course over multiple weeks, so yes time bound
 - look at snowflake breaches !!
 
 
-### Activity 3: 
+## Part C – Planning Professional Networking (LO3)
 
 
 1. Who are my current internal and external professional contacts?
