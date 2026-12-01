@@ -31,13 +31,18 @@ GCP as it is the business strategic move to migrate all business managed applica
 3. What support do I need to engage in these activities (e.g. time, funding, mentoring)?
 - time (Scehduled weekly time, 1 hour in work daily)
 - funding - some udemy course and certificates may require payment
-- 
+- Mentoring perhaps a close collegue , ask the why around everything I do and every decision made 
 
 
 ## Part C – Leveraging Formal Development Routes (LO6)
 
 1. Which formal certifications or qualifications could support my long-term career progression?
+- GCP leadership course
+- Google Cloud Professional Data Engineer
+- dbt Analytics Engineering Certification
+- DMP – Certified Data Management Professional
+- https://www.youtube.com/@DataWithBaraa/videos
+- 
 
+3. What is the likely return on investment (cost vs. time vs. benefit) for each option? What might help me access formal development (e.g. employer sponsorship, mentoring, protected time)
 
-2. What is the likely return on investment (cost vs. time vs. benefit) for each option? What might help me access formal development (e.g. employer sponsorship,
-mentoring, protected time
