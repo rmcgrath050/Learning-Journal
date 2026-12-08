@@ -47,3 +47,34 @@ Switch to a columnar storage format (e.g., Parquet): VRS Change to incremental p
 
 ## Designing sustainable and energy-efficient technology systems
 
+Design decisions in data systems have long-term environmental consequences. Inefficient pipelines, excessive storage, and poor scheduling can lead to:
+- High energy use and carbon emissions
+- Increased cloud costs and infrastructure strain
+- Reputational and compliance risks as ESG standards rise
+
+
+
+#### Core Principles:
+
+1. Understand your impact: Track carbon and energy usage (e.g., with dashboards or usage estimates)
+2. Set sustainability goals: Align workload decisions with ESG or organisational targets
+3. Maximise utilisation: Use auto-scaling, serverless, and spot instances to avoid overprovisioning
+4. Optimise data storage: Apply compression, partitioning, and lifecycle policies
+5. Use energy-efficient regions: Choose cloud regions powered by renewables
+6. Optimise over time: Continuously monitor and improve workloads based on usage and emissions
+7. Reduce downstream impact: Avoid passing inefficiency to consumers or downstream systems
+
+
+
+### Data Eng Scenario 
+1. Understand your impact: Review estimated data volumes, storage size, and expected compute cycles. Use Amazon Web Services (AWS) Cost Explorer or Green House Gas (GHG) proxies to estimate emissions
+2. Set sustainability goals: Agree upfront that storage will be limited to 90 days and compute tasks should remain under a fixed carbon threshold
+3. Maximise utilisation: Use AWS Lambda or Glue with auto-scaling for ingestion and aggregation to avoid running idle VMs.
+4. Optimise storage and transfer: Store data in compressed, partitioned Parquet format. Set up Amazon Simple Storage Service (S3) lifecycle rules to move old data to Glacier.
+5. Use energy-efficient regions Choose a region with high renewable energy usage (e.g. AWS Ireland) unless latency is critical.
+6. Optimise over time: Implement weekly monitoring of compute and storage usage. Set review milestones to improve job logic or eliminate redundancies!!!!!
+7. Reduce downstream impact: Avoid generating bloated reports or unnecessary intermediate files. Deliver only what is needed to end users
+
+
+<br>
+<img width="1606" height="1066" alt="image" src="https://github.com/user-attachments/assets/5ed5442f-d2d1-4668-90c3-ae90eb90faba" />
