@@ -1,0 +1,22 @@
+## Kubernetes vrs serverless
+
+It works because Kubernetes acts as a universal operating layer, and open-source data tools don't care which cloud provider sits underneath them.
+In the UK, regulators like the PRA (Prudential Regulation Authority) and FCA (Financial Conduct Authority) require banks to maintain a tested "exit strategy" under operational resilience rules (such as SS2/21). If GCP suffers a prolonged outage, raises prices unfairly, or terminates a contract, the bank must prove it can move its critical MI reporting to another provider without rewriting its entire data platform.
+
+How the migration actually works in practice
+
+• 1. Standardised Container Packaging (Docker)
+Your data pipelines (Python scripts, Spark jobs, Airflow DAGs) are packaged inside standard Linux containers. A Docker container running on GCP's Kubernetes (GKE) runs the exact same way on AWS's Kubernetes (EKS), Azure (AKS), or a bank's private on-premise servers.
+• 2. Cloud-Agnostic Open-Source Engines
+Instead of using Google-only services (like Google Dataflow or BigQuery), you run open-source software inside those containers:
+	• Orchestration: Apache Airflow instead of Cloud Composer.
+	• Processing: Apache Spark or dbt instead of proprietary GCP ETL tools.
+	• Querying/Storage: Trino or PostgreSQL reading open file formats (like Parquet or Apache Iceberg) instead of proprietary BigQuery tables.
+• 3. Infrastructure-as-Code Re-deployment (Terraform)
+Because you already use Terraform and Git, your cluster definitions and Kubernetes YAML manifests live in code. To exit GCP, your DevOps team swaps the Terraform provider module from google_container_cluster (GKE) to aws_eks_cluster (EKS), spins up a new Kubernetes cluster on AWS, and deploys the exact same container images via Harness or Jenkins.
+• 4. Data Portability (Buckets to S3)
+If your raw and processed MI data is stored in open formats (like Parquet) inside GCP Buckets, you can replicate or sync those files to AWS S3 buckets or on-premise storage. Once the files are copied, your Trino or Spark engine on the new cluster can immediately query them without needing to convert proprietary database backups.
+
+Why Serverless makes this much harder
+
+If you build your MI reporting heavily on BigQuery and Cloud Run functions, your SQL dialect, security permissions, event triggers, and storage engine are tied directly to Google's proprietary code. 
