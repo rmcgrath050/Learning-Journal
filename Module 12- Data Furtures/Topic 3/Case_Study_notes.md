@@ -2,6 +2,8 @@
 ### Part A – Evaluating Environmental ImpactInstructions: Review GreenStack’s current data platform (see case study).
 Identify at least three risks to environmental sustainability.
 
+<br>
+
 Key questions:
 • Where might energy usage be unnecessarily high?
 • Is storage growing in a sustainable way?
@@ -10,23 +12,26 @@ Key questions:
 
 <br>
 Answers:
+<br>
 Risks include:
-- Compute and storage use not currently tracked for emissions, compute waste and night batch runs - no autoscaling!?
-- Storage is growing rapidly - storage therefore not growing in a sustainable way 
-- There’s no agreed approach for data retention or archival  - redundant!
-- Workloads are not region-aware in terms of carbon intensity - energy use may be unnecessarily high!
+<br>
+
+- Compute and storage use not currently tracked for emissions, compute waste and night batch runs, no autoscaling!?
+- Storage is growing rapidly: storage therefore not growing in a sustainable way 
+- There’s no agreed approach for data retention or archival: redundant!
+- Workloads are not region aware in terms of carbon intensity: energy use may be unnecessarily high!
 
 
 <br>
 ### Part B – Applying Sustainable Design Practices
 Instructions:
-Based on what you found in Part A, suggest three specific changes to the system’s
-design or configuration to reduce its environmental impact.
-Refer to either the AWS Sustainability Pillar or the Green Software Foundation
-principles.
+<br>
+Based on what you found in Part A, suggest three specific changes to the system’s design or configuration to reduce its environmental impact.
+Refer to either the AWS Sustainability Pillar or the Green Software Foundation principles.
 
 <br>
 Key questions:
+<br>
 • Could you switch to serverless compute or scheduled batch jobs?
 • Can compression, partitioning or data pruning help?
 • Would changing the location or timing of compute reduce emissions?
