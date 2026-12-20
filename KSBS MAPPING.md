@@ -14,6 +14,10 @@ I applied progressive deployment techniques when migrating the reporting tasks t
 I established a baseline of the number of tasks sending files to the existing LPI CDN location and used this as a validation metric when configuring the new server. I then compared the results after the change to ensure that the expected tasks continued to run and that the correct files were being generated and transferred. Investigating discrepancies/issues via comparing list sent from LPI and there was 2 reports not accounted for - two turned out to be old reports that have been made redundant (raised to manager and this got added as a later cleanup task for team )
 
 
+
+
+
+
 ## Professional Discussion KSBS
 
 
@@ -24,6 +28,50 @@ During the LPI server migration, the LPI engineer initially proposed testing aga
 The risk was that an incorrectly configured task or file destination could affect live reporting/file transfers, and because the new configuration had not been validated, troubleshooting it directly in Production could cause disruption. Also harder to debug on production due to more operational tasks and therefore would also create an incident involving more operational support. 
 
 
+#### K1
+S: currently work with relational sql servers which are on prem and performance monitoring comes from bespoke framework.  It is my role to monitor these daily housekeeping tasks to ensure the integrity and efficiency of the data products. 
+T:  Observe availability and queue depth by checking our control tables which log failures from metadata.
+A: when failure identified, investigate logged error, follow controlled recovery process and validate ingestion. 
+
+
+#### K3
+S: Our sql database is spilit in 4 layers, raw data often had duplicates, mutiple values in one col, and encoding issues. Created risks around data protection, reduncacy, inconsistant dependancies and inaccurate reporting.
+T: ensure data clean , structured and reliabel for reporting while reducing unnecessary duplication and improving performance 
+A: Applied normalisation principles to improve data quality and structure. 
+1NF acheived via atomic values using SQL functions (Substring) 
+In the warehouse layer, we used a star schema, connecting fact and dimension tables using surrogate keys.
+R: Improved data quality, . Replacing repeated descriptive values in fact tables with numeric keys reduces storage and supports referential integrity, while denormalised dims reduce the number of joins required for Power BI reporting.    
+Differences: 
+The key: 1NF establishes an appropriate relational structure.
+The whole key: 2NF eliminates partial dependencies.
+Nothing but the key: 3NF eliminates transitive dependencies.
+
+
+#### K5
+
+S: Data sourced mainly from internal banking systems/ servers, still risks with completeness, accuracy, consistency, suitability for inteneded purpose.  Can not be automatically considered reliable just cause its internal. Customer/ college data - important to understand principles of ethical data sourcing, data obtained lawfully, handled securely and only used for authorised business purposes =  UK GDPR.
+T: During the ingestion of a new Pega batch file, I identified that a particular column contained unexpected NULL values. My task was to investigate whether these NULL values were expected or indicated an issue with the upstream source system. could affect completeness/ reliability of dataset and potentially compromise downstream reporting.
+A: Once identifying that the column had not populated, esclated issue to the upstream team who confirmed this was a bug and were able to raise an incident from this.
+R: Following escaltion of this issue, the batch file was fixed within 48hrs and improved reliabalify and accurancy of the data set. 
+L: As the data originated from an established internal banking system, I understood importance of ensuring it was processed for approved business purpose and in accordance with organisational data governance requirements. Although I was not responsible for approving the source, I recognised that internal data must still be subject to appropriate controls relating to access, security and data quality.
+
+<br> 
+
+
+#### k18
+
+S: Regulated finiancial org, data receievd via sceduled batch file transfers.
+Unlike streaming ingestion, which continuously processes events and is more suitable for low latency use cases such as fraud detection, our reporting environment primarily requires complete datasets at scheduled intervals.
+I had received automated alert indicating an expected dispute file had not arrived, preventing normal ingestion processes, creating waiting dependancies on server.
+
+T: My responisbility to investigate why, identify failure reason and resolve quickly to prevent delay of downstream reporting. 
+A: Validated the failure correct, checked last ingestion timestamp of datasource, once establised true work backwards, check landing zone, connectionstring issue amended , escalted to upsteam team
+R: Correcting string of file allowed expected batch file to become accessble to ingestion process
+L: Experience strengthed process of how to create an escaltion with upstream teams and how scheduled batch ingestion operates, particularly the importance of monitoring, source connectivity, file availability and upstream dependencies.
+
+Tradesoff with steam / on demand: (Why we dont use it or how we could) 
+
+On-demand ingestion could allow files to be processed following a specific request, but our existing automated batch process provides a more predictable approach.
 
 
 
